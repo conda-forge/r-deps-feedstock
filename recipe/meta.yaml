@@ -3,7 +3,7 @@
 
 package:
   name: r-deps
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5f35c0d44b95126de2a10a5c8fc7783a48d77e64c8bbf195fc335b338a48b429
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
